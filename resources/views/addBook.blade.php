@@ -1,4 +1,4 @@
-@extends('layout.mainLayout')
+@extends('layout.main')
 
 @section('title', 'Add Book')
 

@@ -1,5 +1,5 @@
 
-@extends('layout.mainLayout')
+@extends('layout.main')
 
 @section('title', 'Setting')
 
@@ -15,6 +15,6 @@
             <button type="button" class="btn btn-primary px-4" data-bs-toggle="modal" data-bs-target="#editProfileModal">Edit</button>
         </div>
     </div>
-    @include('components.updateSetting')
+    @include('components.updateSettingModal')
 
 @endsection

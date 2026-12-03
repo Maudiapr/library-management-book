@@ -1,4 +1,4 @@
-@extends('layout.authLayout')
+@extends('layout.auth')
 
 @section('title', 'Register')
 @section('mainText', 'Register')
@@ -41,8 +41,8 @@
             <a href="#" class="link-fs text-end">Please read before agreeing.</a>
         </div>
 
-        <div class="d-flex flex-column gap-2 justify-content-center align-items-center">
-            <button type="button" class="button-color" style="color: white;">Create Account</button>
+        <div class="d-flex flex-column gap-2 justify-content-center align-items-center w-100">
+            <button type="button" class="button-color w-100" style="color: white;">Create Account</button>
             <a href="" class="link-fs" style="font-size: 13px;">Already have an account?<span class="fw-bolder"> Log In</span></a>
         </div>
 </div>

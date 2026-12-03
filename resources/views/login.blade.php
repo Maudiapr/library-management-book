@@ -1,4 +1,4 @@
-@extends('layout.authgit a')
+@extends('layout.auth')
 
 @section('title', 'Login')
 @section('mainText', 'Login')
@@ -26,11 +26,11 @@
             </div>
         </div>
 
-        
-        <div class="d-flex flex-column gap-2 justify-content-center align-items-center">
-            <button type="button" class="button-color" style="color: white;">Create Account</button>
-            <a href="" class="link-fs" style="font-size: 13px;">Don't have an account?<span class="fw-bolder"> Sign up</span></a>
+        <div class="d-flex flex-column gap-2  justify-content-center align-items-center">
+            <button type="button" class="button-color w-100" style="color: white;">Create Account</button>
+            <a href="" class="link-fs" style="font-size: 14px;">New here?<span class="fw-bold"> Create an account</span></a>
         </div>
+        
     </div>
 @endsection
 

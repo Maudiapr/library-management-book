@@ -1,4 +1,4 @@
-@extends('layout.mainLayout')
+@extends('layout.main')
 
 @section('title', 'Dashboard')
 
@@ -62,6 +62,6 @@
 
         </div>
     </div>
-    @include('components.updateBook')
-    @include('components.delete')
+    @include('components.updateBookModal')
+    @include('components.deleteBookModal')
 @endsection
