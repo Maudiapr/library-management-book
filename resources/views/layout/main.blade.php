@@ -14,13 +14,14 @@
         <div class="sidebar d-flex flex-column justify-content-between p-3">
             <div class="d-flex flex-column gap-4">
                 <h1 class="text-center title border-bottom border-2 pb-4">Kelola Buku</h1>
+
                 <div class="d-flex flex-column">
 
                     <a href="{{ route('dashboard') }}" class="sidebar-link">
-                      <div class="d-flex gap-3 justify-content-start align-items-center text-center p-1">
-                        <i class="bi bi-pie-chart-fill"></i>
-                        <span>Dashboard</span>
-                      </div>
+                        <div class="d-flex gap-3 justify-content-start align-items-center text-center p-1">
+                            <i class="bi bi-pie-chart-fill"></i>
+                            <span>Dashboard</span>
+                        </div>
                     </a>
 
                     <a href="{{ route('addbook') }}" class="sidebar-link">
@@ -36,16 +37,34 @@
                             <span>Setting</span>
                         </div>
                     </a>
+
                 </div>
             </div>
 
             <div class="footer-sidebar d-flex flex-column">
                 <div class="d-flex align-items-center gap-3 mb-1">
-                    <p class="rounded-circle text-white d-flex align-items-center justify-content-center" style="width: 35px; height: 35px; background-color: #2986cc;">UC</p>
-                    <p class="fw-bold fs-5">Ucup</p>
+
+                    <p
+                        class="rounded-circle text-white d-flex align-items-center justify-content-center"
+                        style="width: 35px; height: 35px; background-color: #2986cc;"
+                    >
+                        {{ Str::upper(Str::substr(auth()->user()->username, 0, 2)) }}
+                    </p>
+
+                    <p class="fw-bold fs-5">
+                        {{ auth()->user()->username }}
+                    </p>
+
                 </div>
 
-                <a href="{{ route('login') }}" class="btn btn-outline-danger w-100">Log Out</a>
+                <form action="{{ route('logout') }}" method="POST" class="w-100">
+                    @csrf
+
+                    <button type="submit" class="btn btn-outline-danger w-100">
+                        Log Out
+                    </button>
+                </form>
+
             </div>
         </div>
 
@@ -77,6 +96,7 @@
             </div>
         </div>
     </div>
+
     @stack('scripts')
 </body>
 </html>
