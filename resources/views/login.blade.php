@@ -5,6 +5,8 @@
 @section('description', 'Welcome back, Admin! Please log in to continue.')
 @section('content')
     <form id="loginAcc" class="d-flex flex-column gap-3" novalidate>
+        @csrf
+        
         <div class="d-flex flex-column">
             <label for="exampleFormControlInput" class="form-label mb-2">Email address</label>
             <input type="email" class="form-control" id="exampleFormControlInput" placeholder="name@example.com" required>

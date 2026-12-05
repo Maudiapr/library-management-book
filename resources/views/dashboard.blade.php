@@ -45,7 +45,7 @@
 
                     <tbody>
                         <tr>
-                            <td>Second Sisters</td>
+                            <td><a href="#" class="text-decoration-none fw-semibold" style="color: black;" data-bs-toggle="modal" data-bs-target="#bookDetailModal">Second Sisters</a></td>
                             <td>Chan Ho-Kei</td>
                             <td>Detective</td>
                             <td>1</td>
@@ -64,4 +64,5 @@
     </div>
     @include('components.updateBookModal')
     @include('components.deleteBookModal')
+    @include('components.informationBookModal')
 @endsection
