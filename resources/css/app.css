@@ -1,9 +1,129 @@
-@import 'tailwindcss';
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+/*auth*/
+.auth-main-text {
+    color: #2986cc;
+    font-weight: 700;
+}
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+.border-soft {
+    border: 1px solid #dee2e6 !important;
+}
+
+.button-color {
+    background-color: #6fa8dc;
+    border: 1px solid rgba(25, 135, 84, 0.25);
+    transition: 0.3s ease;
+    border-radius: 10px;
+    height: 40px;
+    text-align: center; 
+    font-weight: 600;
+}
+
+.button-color:hover {
+    background-color: #2986cc;
+}
+
+.link-fs {
+    font-size: 12px;
+    color: black;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.link-fs:hover {
+    color: #004fd5;
+    text-decoration: underline;
+}
+
+/* masuk ke main */
+.deco-header{
+    border-bottom: 1px solid #dcdcdc;
+    width: 100px;
+}
+
+.title{
+    font-weight: 500;
+    color: #2986cc;
+    font-size: 35px;
+    font-family: fantasy;
+}
+
+.sidebar {
+    width: 230px;
+    min-width: 230px;
+    min-height: 100vh;
+    border-right: 1px solid #e7e7e7;
+    background-color: white;
+}
+
+.sidebar-link {
+    text-decoration: none;
+    color: #000000;
+    padding: 10px;
+}
+
+.sidebar-link:hover {
+    background-color: #2986cc;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.footer-sidebar {
+    border-top: 1px solid #e6e6e6;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding: 1rem 1rem 0;
+    
+}
+
+.main-content {
+    min-width: 0;
+}
+
+.date-info {
+    min-width: 180px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 7px;
+    font-weight: bolder;
+}
+
+.card {
+    min-height: 125px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 7px;
+    background-color: white;
+}
+
+.border-soft {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 180px;
+        min-width: 160px;
+    }
+
+    .main-content {
+        padding: 12px !important;
+    }
+}
+
+/* setting */
+
+.setting-input {
+    height: 55px;
+    background-color: #f8f9fa;
+}
+
+.modal-content {
+    border-radius: 12px;
+    border: 2px solid #adb5bd;
 }
